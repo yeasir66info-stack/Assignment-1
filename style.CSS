@@ -167,7 +167,7 @@
     color:  #575757cd;
     padding-top: 5px;
     padding-left: 12px;
-    padding-bottom: 10px;
+    padding-bottom: 20px;
 
 
     }
@@ -177,5 +177,232 @@
     color:  #575757cd;
     padding-top: 5px;
     padding-left: 12px;
-    padding-bottom: 10px;
+    padding-bottom: 20px;
 }
+
+#meet-heading-2{
+    color: #0d1b2a;
+    font-size: 40px;
+    text-align: center;
+    padding-top: 60px;
+    font-weight: 600;
+    font-family: 'Inter';
+}
+
+#meet-heading-3{
+    font-size: 15px;
+    color: #575757;
+    text-align: center;
+    padding-top: 5px;
+}
+
+.pricing{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    height:auto;
+    min-block-size: 290px;
+    box-shadow:0 10px 25px rgba(0, 0, 0, 0.017);
+    padding-top:12px;
+}
+
+
+.pricing-box{
+    background-color: #ffffff;
+    border: 1px solid #17191d76;
+    width: 320px;
+    border-radius:5px;
+    margin-left: 300px;
+    height: auto;
+    margin-bottom: 10px;
+   
+   
+}
+
+.pricing-box-1{
+    background-color:#0d1b2a;
+    border: 1px solid #0d1b2a;
+    width: 320px;
+    border-radius:5px;
+    height: auto;
+    margin-bottom: 10px;
+   
+}
+
+.pricing-box-2{
+    background-color: #f8f9fb;
+    border: 1px solid #e5e7eb;
+    width: 350px;
+    border-radius:5px;
+    margin-right: 200px;
+    margin-bottom: 10px;
+    
+}
+
+#pricing-heading{
+    padding: 8px 20px;
+}
+
+
+#pricing-heading h2{
+    font-size: 11px;
+    color:#888888;
+}
+
+#pricing-heading h1{
+    font-size: 35px;
+    font-weight: 600;
+    color: #0d1b2a;
+    width: 20px;
+}
+
+#pricing-heading h3{
+    font-size: 14px;
+    color: #888888;
+   
+}
+
+.line{
+    height:1px;
+    background: #e5e7eb;
+    margin-bottom:5px;
+    margin: 0px 12px;
+}
+
+.list-item{
+  list-style-position: inside;
+   padding-left: 0;
+   margin-top: 10px;
+    
+}
+
+.list-item li{
+   font-size: 14px;
+    color: #333333;
+    padding-left: 14px;
+    margin-bottom: 2px;
+}
+
+
+.third-button{
+    width: 100%;              
+    padding: 14px 20px;       
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #2563eb;
+    background-color: #ffffff;
+    border: 2px solid #2563eb;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom:4px;
+}
+  #pricing-heading-1{
+    padding: 8px 20px;
+  }
+ #pricing-heading-1 h2{
+    font-size: 13px;
+    color: #93c5fd;
+}
+#pricing-heading-1 h1{
+    font-size: 35px;
+    color: #ffffff;
+   
+}
+ 
+#pricing-heading-1 h3{
+    font-size: 13px;
+    color: #888888df; 
+}   
+
+.line-1{
+    height:1px;
+    background:  #ffffff3f;
+    margin-bottom:5px;
+    margin: 0px 12px;
+}
+
+.list-item-1{
+    list-style-position: inside;
+    padding-left: 0;
+    margin-top: 10px;
+}
+
+.list-item-1 li{
+   font-size: 14px;
+    color: #ffffffd8;
+    padding-left: 14px;
+    margin-bottom: 2px;
+}
+
+.third-button-1{
+    width: 100%;              
+    padding: 14px 20px;       
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #2563eb;
+    border: 2px solid #2563eb;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom:4px;
+}
+
+ #pricing-heading-2{
+    padding: 8px 20px;
+  }
+
+#pricing-heading-2 h2{
+     font-size: 14px;
+    color: #888888;
+}
+
+#pricing-heading-2 h1{
+    font-size: 40px;
+    color: #0d1b2a;
+   
+}
+
+#pricing-heading-2 h3{
+    font-size: 13px;
+    color: #888888; 
+}   
+
+.line-2{
+    height:1px;
+    background:  #e5e7eb;
+    margin-bottom:5px;
+    margin: 0px 12px;
+}
+
+.list-item-2{
+    list-style-position: inside;
+    padding-left: 0;
+    margin-top: 10px;
+}
+
+.list-item-2 li{
+   font-size: 14px;
+    color:#333333;
+    padding-left: 14px;
+    margin-bottom: 2px;
+}
+
+.third-button-2{
+    width: 100%;              
+    padding: 14px 20px;       
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #0d1b2a;
+    background-color: #f8f9fb;
+    border: 2px solid #0d1b2a;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom:4px;
+    margin-bottom: 4px;
+}
+
+
+
