@@ -232,7 +232,7 @@
     justify-content: space-between;
     gap: 10px;
     height:auto;
-    min-block-size: 290px;
+    min-block-size: 320px;
     box-shadow:0 10px 25px rgba(0, 0, 0, 0.017);
     padding-top:12px;
 }
@@ -245,7 +245,7 @@
     border-radius:5px;
     margin-left: 300px;
     height: auto;
-    margin-bottom: 10px;
+    margin-bottom: 25px;
    
    
 }
@@ -256,7 +256,7 @@
     width: 320px;
     border-radius:5px;
     height: auto;
-    margin-bottom: 10px;
+    margin-bottom: 25px;
    
 }
 
@@ -266,12 +266,12 @@
     width: 350px;
     border-radius:5px;
     margin-right: 200px;
-    margin-bottom: 10px;
+    margin-bottom: 25px;
     
 }
 
 #pricing-heading{
-    padding: 8px 20px;
+    padding: 15px 20px;
 }
 
 
@@ -329,7 +329,7 @@
     margin-bottom:4px;
 }
   #pricing-heading-1{
-    padding: 8px 20px;
+    padding: 15px 20px;
   }
  #pricing-heading-1 h2{
     font-size: 13px;
@@ -381,7 +381,7 @@
 }
 
  #pricing-heading-2{
-    padding: 8px 20px;
+    padding: 15px 20px;
   }
 
 #pricing-heading-2 h2{
@@ -435,12 +435,65 @@
     margin-bottom: 4px;
 }
 
+.contact-section{
+    Text-align: center;
+    
+}
+
+#contact-unordered-list{
+    font-size: 25px;
+    font-weight: 600;
+    color:rgba(42, 42, 199, 0.897);
+    margin-top: 85px;
+    word-spacing: 8px;
+    margin-bottom: 10px;
+
+}
+
+#contact-title{
+    font-size: 50px;
+    font-weight: 600;
+    color: black;
+    margin-bottom: 10px;
+}
+
+#contact-description{
+    font-size: 18px;
+    color: rgba(129, 64, 64, 0.832);
+    margin-bottom: 20px;
+}
+
+.fourth-button{
+    background-color:blue ;
+    padding: 14px 45px;
+    font-size: 18px;
+    color: white ;
+    font-weight: 600;
+    border:none;
+    outline:none;
+    border-radius: 5px;
+    cursor: pointer; 
+    margin-bottom: 35px;
+}
+
+.contact{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 550px;
+    margin-right: 550px;
+    margin-bottom: 50px;
+    font-size: 18px;
+    font-weight: 600;
+    color: rgba(3, 3, 47, 0.752);
+}
+
+
 .footer-section{
     display: flex;
     justify-content: space-between;
     background-color:#0d1b2a;
     padding: 35px 0;
-    margin-top: 40px; 
+    margin-top: 120px; 
 }
 
 footer h2{
