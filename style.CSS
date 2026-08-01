@@ -9,6 +9,37 @@
     font-size: 34px;
 }
 
+.navigation{
+    font-size: 18px ;
+    color:#575757;
+    margin-top: 20px;
+    padding-left: 450px;
+
+}
+
+.navigation-1{
+    font-size:18px;
+    color:#575757;
+    margin-top: 20px;
+}
+
+    .navigation-2{
+        font-size:18px;
+        color:#575757;
+        margin-top: 20px;
+    }
+    .navigation-3{
+        font-size:18px;
+        color:#575757;
+        margin-top: 20px;
+    }
+
+    .navigation-4{
+        font-size:18px;
+        color:#575757;
+        margin-top: 20px;
+    }
+ 
 .first-button{
     background-color:#4e47ff ;
     padding: 12px 41.5px;
